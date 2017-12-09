@@ -2,10 +2,13 @@ I am planning to write challenging and interesting python projects and works.
 
  Done Till now : 
 	Updated documentation for Tracking Bird Migration & Whiskey Classification.
+
 	Wrote a snake game, PR open: test case to be resolved.
 
 I wish to make a Python script to use Neural Networks to play OPEN AI games
+
 I wish to make a Python script for object detection using opencv
+
 more to be added later
 
 Future Work: I wish to implement great Python Projects.
