@@ -1,9 +1,12 @@
 I am planning to write challenging and interesting python projects and works.
 
  Done Till now : 
+
 	Updated documentation for Tracking Bird Migration & Whiskey Classification.
 
 	Wrote a snake game, PR open: test case to be resolved.
+
+
 
 I wish to make a Python script to use Neural Networks to play OPEN AI games
 
