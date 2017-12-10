@@ -24,3 +24,5 @@ Until 30th December: .py to detect object using openCV
 Until January End: More interesting projects.
 
 Note: Since my Exams are until 15th December 2017, I am unable to contribute in full fledge.
+
+`@prateekiiest :  A good plan. I appreciate it`
